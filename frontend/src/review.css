@@ -1,0 +1,110 @@
+.reviewBox {
+  margin: auto;
+  width: min(935px, 96vw);
+  max-height: 90dvh;
+  color: #183d32;
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 24px 85px #062b2533;
+  padding: 0;
+}
+.reviewBox[open] {
+  display: flex;
+  flex-direction: column;
+}
+.reviewBox::backdrop {
+  background: #052a2380;
+  backdrop-filter: blur(4px);
+}
+.reviewTitle,
+.reviewOptions,
+.reviewFoot {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 19px 25px;
+}
+.reviewTitle h2 {
+  font-size: 21px;
+}
+.reviewTitle p,
+.reviewOptions > span {
+  font-size: 12px;
+  color: #577368;
+  overflow-wrap: anywhere;
+}
+.reviewTitle .icon-btn,
+.reviewFoot .secondary {
+  margin-left: auto;
+}
+.fileMark {
+  padding: 12px;
+  color: #15684e;
+  background: #e6f3ee;
+  border-radius: 13px;
+}
+.reviewOptions {
+  padding-top: 0;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.reviewRows {
+  overflow: auto;
+  min-height: 80px;
+}
+.reviewRows th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reviewRows td {
+  padding-block: 10px;
+  overflow-wrap: anywhere;
+  max-width: 230px;
+}
+.reviewBox small {
+  display: block;
+  font-size: 11px;
+  color: #61776c;
+  margin-top: 3px;
+}
+.reviewBox input {
+  accent-color: #12644c;
+  width: 15px;
+  height: 15px;
+  vertical-align: middle;
+}
+.reviewFoot {
+  border-top: 1px solid #dfe6e3;
+  flex-wrap: wrap;
+}
+.reviewFoot strong {
+  font-size: 19px;
+}
+.reviewBox [role="alert"] {
+  color: #a34222;
+  padding: 8px 25px;
+}
+@media (max-width: 650px) {
+  .reviewFoot > div {
+    width: 100%;
+  }
+  .reviewTitle,
+  .reviewOptions,
+  .reviewFoot {
+    padding: 12px 14px;
+    gap: 7px;
+  }
+  .reviewOptions > span {
+    display: none;
+  }
+  .reviewRows table {
+    min-width: 690px;
+  }
+  .reviewFoot .secondary {
+    margin-left: 0;
+  }
+  .reviewBox {
+    max-height: 95dvh;
+  }
+}

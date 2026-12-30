@@ -1,0 +1,150 @@
+.gate {
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  min-height: 100dvh;
+  background: #fcfdfc;
+}
+.story {
+  background:
+    radial-gradient(ellipse at bottom right, #19694e, transparent 70%), #0c3028;
+  padding: 6vh 5vw;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.story .brand {
+  padding: 0;
+}
+.pitch {
+  margin: auto 0;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 14vh;
+}
+.pitch h2 {
+  color: white;
+  font-size: clamp(42px, 5.2vw, 90px);
+  line-height: 1.09;
+  letter-spacing: -0.055em;
+}
+.pitch em {
+  font-style: normal;
+  color: #b1eacb;
+}
+.pitch p {
+  margin-top: 24px;
+  font-size: 17px;
+  color: #cae3da;
+  line-height: 1.65;
+  max-width: 360px;
+}
+.story > svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 35%;
+  pointer-events: none;
+}
+.entry {
+  display: grid;
+  place-items: center;
+  padding: 36px 24px;
+}
+.entry form {
+  width: min(100%, 380px);
+}
+.entry h1 {
+  font-size: 34px;
+}
+.entry p {
+  font-size: 14px;
+  color: #65776e;
+  margin: 10px 0 34px;
+}
+.entry label {
+  display: block;
+  font-size: 13px;
+  font-weight: 550;
+  margin: 19px 0;
+}
+.entry input {
+  display: block;
+  font-size: 14px;
+  border: 1px solid #d8e3dd;
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  width: 100%;
+  margin-top: 8px;
+  font-weight: 400;
+}
+.pw {
+  position: relative;
+}
+.pw input {
+  padding-right: 50px;
+}
+.pw button {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64776e;
+}
+.entry .primary {
+  width: 100%;
+  margin: 8px 0 24px;
+  min-height: 49px;
+  font-size: 15px;
+}
+.swap {
+  text-align: center;
+  color: #63756c;
+  font-size: 13px;
+}
+.swap button {
+  color: #11634f;
+  font-weight: 650;
+}
+.entry [role="alert"] {
+  color: #9c3c21;
+  margin: 10px 0;
+}
+.account {
+  width: 100%;
+  overflow: hidden;
+}
+.account strong,
+.account small {
+  display: block;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.account button {
+  font-size: 12px;
+  color: #c5edda;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+@media (max-width: 720px) {
+  .gate {
+    display: flex;
+    flex-direction: column;
+  }
+  .story {
+    padding: 24px;
+  }
+  .pitch,
+  .story > svg {
+    display: none;
+  }
+  .entry {
+    padding: 50px 24px;
+  }
+  .entry h1 {
+    font-size: 29px;
+  }
+}
