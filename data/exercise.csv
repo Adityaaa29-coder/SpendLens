@@ -1,0 +1,6 @@
+id,date,merchant,type,amount_paise,original_id
+T1,2027-01-04,Cafe,debit,45000,
+T1,2027-01-04,Cafe,debit,45000,
+T2,2027-01-05,Cafe,refund,15000,T1
+T3,2027-01-05,Metro,debit,6000,
+T4,2027-01-05,Metro,debit,6000,

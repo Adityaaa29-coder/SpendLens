@@ -1,0 +1,289 @@
+merchant,category
+bakery,Food & dining
+city bakery,Food & dining
+upi bakery,Food & dining
+bistro,Food & dining
+city bistro,Food & dining
+upi bistro,Food & dining
+diner,Food & dining
+city diner,Food & dining
+upi diner,Food & dining
+tandoor,Food & dining
+city tandoor,Food & dining
+upi tandoor,Food & dining
+dhaba,Food & dining
+city dhaba,Food & dining
+upi dhaba,Food & dining
+catering,Food & dining
+city catering,Food & dining
+upi catering,Food & dining
+burger,Food & dining
+city burger,Food & dining
+upi burger,Food & dining
+biryani,Food & dining
+city biryani,Food & dining
+upi biryani,Food & dining
+kitchen,Food & dining
+city kitchen,Food & dining
+upi kitchen,Food & dining
+tea stall,Food & dining
+city tea stall,Food & dining
+upi tea stall,Food & dining
+canteen,Food & dining
+city canteen,Food & dining
+upi canteen,Food & dining
+cafe,Food & dining
+city cafe,Food & dining
+upi cafe,Food & dining
+taxi,Transport
+city taxi,Transport
+upi taxi,Transport
+cab service,Transport
+city cab service,Transport
+upi cab service,Transport
+bus ticket,Transport
+city bus ticket,Transport
+upi bus ticket,Transport
+bus pass,Transport
+city bus pass,Transport
+upi bus pass,Transport
+petrol,Transport
+city petrol,Transport
+upi petrol,Transport
+diesel,Transport
+city diesel,Transport
+upi diesel,Transport
+parking,Transport
+city parking,Transport
+upi parking,Transport
+toll plaza,Transport
+city toll plaza,Transport
+upi toll plaza,Transport
+transit,Transport
+city transit,Transport
+upi transit,Transport
+auto ride,Transport
+city auto ride,Transport
+upi auto ride,Transport
+metro,Transport
+city metro,Transport
+upi metro,Transport
+railway,Transport
+city railway,Transport
+upi railway,Transport
+fashion,Shopping
+city fashion,Shopping
+upi fashion,Shopping
+apparel,Shopping
+city apparel,Shopping
+upi apparel,Shopping
+footwear,Shopping
+city footwear,Shopping
+upi footwear,Shopping
+electronics,Shopping
+city electronics,Shopping
+upi electronics,Shopping
+shoes,Shopping
+city shoes,Shopping
+upi shoes,Shopping
+garments,Shopping
+city garments,Shopping
+upi garments,Shopping
+clothing,Shopping
+city clothing,Shopping
+upi clothing,Shopping
+furniture,Shopping
+city furniture,Shopping
+upi furniture,Shopping
+jewellers,Shopping
+city jewellers,Shopping
+upi jewellers,Shopping
+mall,Shopping
+city mall,Shopping
+upi mall,Shopping
+textiles,Shopping
+city textiles,Shopping
+upi textiles,Shopping
+boutique,Shopping
+city boutique,Shopping
+upi boutique,Shopping
+vegetables,Groceries
+city vegetables,Groceries
+upi vegetables,Groceries
+kirana,Groceries
+city kirana,Groceries
+upi kirana,Groceries
+produce market,Groceries
+city produce market,Groceries
+upi produce market,Groceries
+fruits,Groceries
+city fruits,Groceries
+upi fruits,Groceries
+grocery,Groceries
+city grocery,Groceries
+upi grocery,Groceries
+grocers,Groceries
+city grocers,Groceries
+upi grocers,Groceries
+supermarket,Groceries
+city supermarket,Groceries
+upi supermarket,Groceries
+fresh produce,Groceries
+city fresh produce,Groceries
+upi fresh produce,Groceries
+dairy,Groceries
+city dairy,Groceries
+upi dairy,Groceries
+milk store,Groceries
+city milk store,Groceries
+upi milk store,Groceries
+provisions,Groceries
+city provisions,Groceries
+upi provisions,Groceries
+organic foods,Groceries
+city organic foods,Groceries
+upi organic foods,Groceries
+broadband,Utilities
+city broadband,Utilities
+upi broadband,Utilities
+mobile recharge,Utilities
+city mobile recharge,Utilities
+upi mobile recharge,Utilities
+electricity,Utilities
+city electricity,Utilities
+upi electricity,Utilities
+internet,Utilities
+city internet,Utilities
+upi internet,Utilities
+gas bill,Utilities
+city gas bill,Utilities
+upi gas bill,Utilities
+water bill,Utilities
+city water bill,Utilities
+upi water bill,Utilities
+power bill,Utilities
+city power bill,Utilities
+upi power bill,Utilities
+wifi,Utilities
+city wifi,Utilities
+upi wifi,Utilities
+telecom,Utilities
+city telecom,Utilities
+upi telecom,Utilities
+phone bill,Utilities
+city phone bill,Utilities
+upi phone bill,Utilities
+utility bill,Utilities
+city utility bill,Utilities
+upi utility bill,Utilities
+gas cylinder,Utilities
+city gas cylinder,Utilities
+upi gas cylinder,Utilities
+tuition,Education
+city tuition,Education
+upi tuition,Education
+academy,Education
+city academy,Education
+upi academy,Education
+course,Education
+city course,Education
+upi course,Education
+bookstore,Education
+city bookstore,Education
+upi bookstore,Education
+school fees,Education
+city school fees,Education
+upi school fees,Education
+college,Education
+city college,Education
+upi college,Education
+training,Education
+city training,Education
+upi training,Education
+library,Education
+city library,Education
+upi library,Education
+coaching,Education
+city coaching,Education
+upi coaching,Education
+learning,Education
+city learning,Education
+upi learning,Education
+university,Education
+city university,Education
+upi university,Education
+exam fees,Education
+city exam fees,Education
+upi exam fees,Education
+medicals,Health
+city medicals,Health
+upi medicals,Health
+diagnostics,Health
+city diagnostics,Health
+upi diagnostics,Health
+medical store,Health
+city medical store,Health
+upi medical store,Health
+medicine,Health
+city medicine,Health
+upi medicine,Health
+chemist,Health
+city chemist,Health
+upi chemist,Health
+pharmacy,Health
+city pharmacy,Health
+upi pharmacy,Health
+hospital,Health
+city hospital,Health
+upi hospital,Health
+clinic,Health
+city clinic,Health
+upi clinic,Health
+dentist,Health
+city dentist,Health
+upi dentist,Health
+optical,Health
+city optical,Health
+upi optical,Health
+pathology,Health
+city pathology,Health
+upi pathology,Health
+healthcare,Health
+city healthcare,Health
+upi healthcare,Health
+streaming,Entertainment
+city streaming,Entertainment
+upi streaming,Entertainment
+theatre,Entertainment
+city theatre,Entertainment
+upi theatre,Entertainment
+cinema,Entertainment
+city cinema,Entertainment
+upi cinema,Entertainment
+movie tickets,Entertainment
+city movie tickets,Entertainment
+upi movie tickets,Entertainment
+concert,Entertainment
+city concert,Entertainment
+upi concert,Entertainment
+music pass,Entertainment
+city music pass,Entertainment
+upi music pass,Entertainment
+gaming,Entertainment
+city gaming,Entertainment
+upi gaming,Entertainment
+multiplex,Entertainment
+city multiplex,Entertainment
+upi multiplex,Entertainment
+video pass,Entertainment
+city video pass,Entertainment
+upi video pass,Entertainment
+amusement park,Entertainment
+city amusement park,Entertainment
+upi amusement park,Entertainment
+film club,Entertainment
+city film club,Entertainment
+upi film club,Entertainment
+games,Entertainment
+city games,Entertainment
+upi games,Entertainment
