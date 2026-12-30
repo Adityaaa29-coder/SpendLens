@@ -1,0 +1,25 @@
+Rose Bakery                  Food & dining      Food & dining      0.84
+Tandoor Corner               Food & dining      Food & dining      0.89
+Midnight Noodles             Food & dining      Uncategorised      0.34
+Westside Diagnostics         Health             Health             0.83
+Square Chemist               Health             Health             0.89
+Dr Gupta                     Health             Uncategorised      0.14
+Axis Coaching                Education          Education          0.86
+Bright Academy               Education          Education          0.85
+Online Tutor                 Education          Uncategorised      0.23
+Home Broadband               Utilities          Utilities          0.84
+West Gas Bill                Utilities          Utilities          0.96
+Fiber Connection             Utilities          Uncategorised      0.41
+Night Taxi                   Transport          Transport          0.87
+North Toll Plaza             Transport          Transport          0.86
+Rickshaw Stand               Transport          Uncategorised      0.35
+Galaxy Theatre               Entertainment      Entertainment      0.89
+Riverside Concert            Entertainment      Entertainment      0.65
+Ticket Booth                 Entertainment      Uncategorised      0.37
+Town Footwear                Shopping           Shopping           0.85
+Summit Textiles              Shopping           Shopping           0.84
+Sports Goods                 Shopping           Uncategorised      0.49
+Raj Kirana                   Groceries          Groceries          0.85
+Fresh Valley Vegetables      Groceries          Groceries          0.90
+Spice Basket                 Groceries          Uncategorised      0.29
+Fictional examples: 24. Assigned: 16. Correct: 16. Deferred: 8.
