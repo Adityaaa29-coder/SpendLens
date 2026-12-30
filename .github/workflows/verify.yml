@@ -1,0 +1,35 @@
+name: Verify SpendLens
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: tester
+          POSTGRES_PASSWORD: ephemeral
+          POSTGRES_DB: ledger
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U tester -d ledger"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+        env:
+          TEST_POSTGRES_URL: postgresql+psycopg://tester:ephemeral@localhost:5432/ledger
+      - run: docker build -t spendlens:test .
+      - name: Check container and frontend
+        run: |
+          docker run -d --name ledger -p 127.0.0.1:8000:8000 spendlens:test
+          curl -fsS --retry 15 --retry-connrefused --retry-delay 2 http://127.0.0.1:8000/api/health
+          curl -fsS http://127.0.0.1:8000/ | grep 'id="root"'
