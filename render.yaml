@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: spendlens
+    runtime: docker
+    plan: free
+    autoDeployTrigger: "off"
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: spendlens-ledger
+          property: connectionString
+      - key: SPENDLENS_SECRET
+        generateValue: true
+      - key: SPENDLENS_HTTPS
+        value: "1"
+databases:
+  - name: spendlens-ledger
+    plan: free
+    ipAllowList: []
