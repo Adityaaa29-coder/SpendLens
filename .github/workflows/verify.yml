@@ -31,5 +31,6 @@ jobs:
       - name: Check container and frontend
         run: |
           docker run -d --name ledger -p 127.0.0.1:8000:8000 spendlens:test
-          curl -fsS --retry 15 --retry-connrefused --retry-delay 2 http://127.0.0.1:8000/api/health
+          trap 'docker logs ledger' ERR
+          curl -fsS --retry 15 --retry-all-errors --retry-delay 2 --max-time 5 http://127.0.0.1:8000/api/health
           curl -fsS http://127.0.0.1:8000/ | grep 'id="root"'
